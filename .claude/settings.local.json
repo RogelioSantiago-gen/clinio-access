@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.indiscapacidad.cdmx.gob.mx)",
+      "WebSearch",
+      "WebFetch(domain:lsm.indiscapacidad.cdmx.gob.mx)"
+    ]
+  }
+}

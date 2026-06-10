@@ -1,0 +1,470 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+font-family: 'Nunito', 'Segoe UI', sans-serif;
+
+:root {
+  --clinio-primary: #00C896;
+  --clinio-primary-dark: #00c896;
+  --clinio-accent-soft: #E6FFFA;
+  --clinio-video-blue: #BFEAF8;
+  --clinio-dark: #0D2B3E;
+  --clinio-muted: #6B8EA6;
+  --clinio-border: #E2EEF3;
+  --clinio-soft: #E8F4F8;
+  --clinio-white: #FFFFFF;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito', 'Segoe UI', sans-serif;
+  background: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family:  'Nunito';
+}
+
+/* DEVICE */
+
+.clinio-stage {
+  min-height: 100vh;
+  width: 100%;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(0, 200, 150, 0.10), transparent 32%),
+    radial-gradient(circle at 85% 25%, rgba(13, 43, 62, 0.10), transparent 28%),
+    linear-gradient(160deg, #e8f4f8 0%, #f4f9fc 58%, #ffffff 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 22px;
+  font-family: 'Nunito', 'Segoe UI', sans-serif;
+}
+
+.clinio-device {
+  width: min(100%, 430px);
+  height: min(870px, calc(100vh - 44px));
+  background: #050B12;
+  border-radius: 42px;
+  padding: 12px;
+  box-shadow:
+    0 28px 70px rgba(13, 43, 62, 0.24),
+    inset 0 0 0 1px rgba(255,255,255,0.12);
+  position: relative;
+}
+
+.clinio-statusbar {
+  height: 28px;
+  color: #FFFFFF;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 22px;
+  font-size: 12px;
+  font-weight: 700;
+  background: #050B12;
+}
+
+.clinio-screen {
+  height: calc(100% - 28px);
+  background: #ffffff;
+  border-radius: 32px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.clinio-content {
+  flex: 1;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(13, 43, 62, 0.25) transparent;
+}
+
+.clinio-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.clinio-content::-webkit-scrollbar-thumb {
+  background: rgba(13, 43, 62, 0.25);
+  border-radius: 999px;
+}
+
+/* LOGIN */
+
+.login-pro {
+  min-height: 100%;
+  background: #ffffff;
+}
+
+.login-hero {
+  position: relative;
+  z-index: 1;
+  padding: 6px 18px 16px;
+}
+
+/* LOGO */
+
+.login-logo-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 2px;
+  width: 176px;
+  max-width: 68%;
+  min-height: 56px;
+  overflow: visible;
+}
+
+.login-logo {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  mix-blend-mode: multiply;
+  filter: drop-shadow(0 10px 18px rgba(13, 43, 62, 0.04));
+}
+
+/* TEXTO */
+
+.welcome-copy {
+  text-align: center;
+  margin-top: 0;
+}
+
+.welcome-copy h1 {
+  margin: 0;
+  color: var(--clinio-dark);
+  font-size: clamp(29px, 6.7vw, 36px);
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.welcome-copy h1 span {
+  display: block;
+  color: var(--clinio-primary-dark);
+  font-size: clamp(18px, 4.7vw, 23px);
+  line-height: 1.18;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-top: 6px;
+}
+
+.welcome-copy p {
+  max-width: 320px;
+  margin: 7px auto 0;
+  color: var(--clinio-muted);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.36;
+}
+
+/* ASTRO */
+
+.astro-card {
+  margin: 10px auto 0;
+  position: relative;
+  width: 84%;
+  max-width: 340px;
+  height: 395px;
+  min-height: 395px;
+  border-radius: 32px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 50% 42%,
+      rgba(191, 234, 248, 0.72),
+      rgba(239, 250, 253, 0.94) 56%,
+      rgba(255, 255, 255, 1) 100%
+    );
+  border: none;
+  box-shadow:
+    0 14px 34px rgba(13, 43, 62, 0.08),
+    0 0 34px rgba(0, 200, 150, 0.08);
+}
+
+.astro-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 32px;
+  pointer-events: none;
+  z-index: 3;
+  box-shadow:
+    inset 0 0 18px rgba(255, 255, 255, 0.55),
+    inset 0 0 34px rgba(255, 255, 255, 0.38);
+}
+
+.astro-video {
+  width: 130%;
+  height: 137%;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+  left: -45px;
+  position: relative;
+  z-index: 1;
+  transform: scale(1.05) translateY(-12px);
+  border-radius: 32px;
+  background: transparent;
+
+  -webkit-mask-image: radial-gradient(
+    ellipse at center,
+    black 60%,
+    rgba(0, 0, 0, 0.88) 76%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    ellipse at center,
+    black 60%,
+    rgba(0, 0, 0, 0.88) 76%,
+    transparent 100%
+  );
+}
+
+/* WAVE */
+
+.wave-wrap {
+  margin-top: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  color: var(--clinio-muted);
+  font-size: 9.8px;
+  font-weight: 600;
+}
+
+.waveform {
+  height: 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.waveform div {
+  width: 4px;
+  border-radius: 999px;
+  background: var(--clinio-primary);
+  transform-origin: center;
+  animation: wavePulse 1s ease-in-out infinite;
+}
+
+@keyframes wavePulse {
+  0%, 100% {
+    transform: scaleY(0.12);
+    opacity: 0.3;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+/* FLOAT */
+
+@keyframes astroFloat {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-9px); }
+}
+
+.astro-card-animate {
+  animation:
+    fadeInUp 0.6s ease-out 0.62s both,
+    astroFloat 3.8s ease-in-out 1.4s infinite;
+}
+
+/* SEQUENTIAL FADE-IN */
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+
+.anim-logo    { animation: fadeInUp 0.5s ease-out 0.10s both; }
+.anim-copy    { animation: fadeInUp 0.5s ease-out 0.35s both; }
+.anim-wave    { animation: fadeInUp 0.5s ease-out 0.90s both; }
+.anim-actions { animation: fadeInUp 0.5s ease-out 1.10s both; }
+
+/* LSM LIVE BADGE */
+
+@keyframes dotBlink {
+  0%, 100% { opacity: 1;   transform: scale(1);   }
+  50%       { opacity: 0.2; transform: scale(0.65); }
+}
+
+.lsm-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(0, 200, 150, 0.10);
+  border: 1px solid rgba(0, 200, 150, 0.32);
+  border-radius: 999px;
+  padding: 3px 10px 3px 7px;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--clinio-primary-dark);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.lsm-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #00C896;
+  flex-shrink: 0;
+  animation: dotBlink 1.3s ease-in-out infinite;
+}
+
+/* BUTTONS */
+
+.login-actions {
+  margin-top: 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.login-actions button {
+  min-height: 48px;
+  border-radius: 18px;
+  box-shadow: 0 12px 24px rgba(0, 200, 150, 0.14);
+}
+
+.login-actions button:hover {
+  transform: translateY(-1px);
+}
+
+/* RESPONSIVE */
+
+@media (max-height: 880px) {
+  .clinio-device {
+    height: min(845px, calc(100vh - 28px));
+  }
+
+  .login-hero {
+    padding-top: 6px;
+  }
+
+  .login-logo-wrap {
+    width: 165px;
+    min-height: 50px;
+    margin-bottom: 0;
+  }
+
+  .welcome-copy h1 {
+    font-size: 30px;
+  }
+
+  .welcome-copy h1 span {
+    font-size: 20px;
+  }
+
+  .welcome-copy p {
+    font-size: 11.5px;
+    margin-top: 5px;
+  }
+
+  .astro-card {
+    height: 380px;
+    min-height: 380px;
+  }
+
+  .astro-video {
+    transform: scale(1.04) translateY(-10px);
+  }
+
+  .login-actions button {
+    min-height: 46px;
+  }
+}
+
+@media (max-height: 760px) {
+  .login-logo-wrap {
+    width: 150px;
+    min-height: 46px;
+  }
+
+  .welcome-copy h1 {
+    font-size: 27px;
+  }
+
+  .welcome-copy h1 span {
+    font-size: 17px;
+  }
+
+  .welcome-copy p {
+    font-size: 10.8px;
+    margin-top: 4px;
+  }
+
+  .astro-card {
+    height: 330px;
+    min-height: 330px;
+  }
+
+  .astro-video {
+    transform: scale(1.03) translateY(-8px);
+  }
+
+  .wave-wrap {
+    margin-top: 4px;
+  }
+
+  .login-actions {
+    margin-top: 7px;
+  }
+
+  .login-actions button {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 520px) {
+  .clinio-stage {
+    padding: 0;
+    align-items: stretch;
+  }
+
+  .clinio-device {
+    width: 100%;
+    height: 100vh;
+    border-radius: 0;
+    padding: 0;
+  }
+
+  .clinio-statusbar {
+    display: none;
+  }
+
+  .clinio-screen {
+    height: 100%;
+    border-radius: 0;
+  }
+
+  .login-hero {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .astro-card {
+    height: 390px;
+    min-height: 390px;
+  }
+}
